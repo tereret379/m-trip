@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Order Details</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            background-color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        
+        .phone-wrapper {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .crop-container {
+            width: 100%;
+            height: 2500px; 
+            position: relative;
+            overflow: hidden;
+        }
+
+        iframe {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: none;
+            
+            /* --- НАСТРОЙКА ПОД ТВОЙ СКРИНШОТ --- */
+            /* Увеличили базовый сдвиг до 210px и подняли коэффициент ширины до 68vw, 
+               чтобы полностью спрятать карту и заголовок секции */
+            top: calc(-210px - 68vw); 
+        }
+    </style>
+</head>
+<body>
+
+<div class="phone-wrapper">
+    <div class="crop-container">
+        <iframe src="https://driver.mozio.com/785797382enhqiu/c6cf9db168f34d44adad3d4ad7b32e25/?driverId=785797" allow="geolocation"></iframe>
+    </div>
+</div>
+
+</body>
+</html>
